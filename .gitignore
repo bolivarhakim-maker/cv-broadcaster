@@ -1,0 +1,8 @@
+# Entorno virtual y credenciales
+.env
+venv/
+__pycache__/
+
+# Base de datos local y archivos personales
+data/empresas.db
+*.log

@@ -1,0 +1,15 @@
+Estimado equipo de selección de {nombre_empresa},
+
+Muy buenos días/tardes. Me pongo en contacto con ustedes con la firme intención de postularme a la posición de {puesto}.
+
+Estudio Análisis de Sistemas y dispongo de una sólida formación centrada en el desarrollo de software, la arquitectura lógica y la gestión de redes. Mi recorrido académico y práctico me ha permitido afianzar habilidades técnicas orientadas a la solución de incidencias complejas, la optimización de recursos tecnológicos y la ejecución de alternativas eficientes que responden de manera directa a la dinámica operativa de las organizaciones.
+
+Mis principales fortalezas son la adaptabilidad tecnológica, el enfoque analítico y la aptitud para integrarme con rapidez en equipos de trabajo heterogéneos. Cuento con trayectoria directa en soporte técnico, mantenimiento informático, administración de redes y el desarrollo de proyectos enfocados en la mejora continua y automatización de procesos, lo que me otorga una comprensión integral tanto del software como del hardware y la infraestructura de redes.
+
+Adjunto mi currículum en formato PDF para que tengan acceso a una revisión detallada de mis cualificaciones, competencias técnicas y proyectos desarrollados.
+
+Agradezco de antemano su atención a esta propuesta. Quedo a su completa disposición para pactar una entrevista técnica o presencial en el momento que consideren adecuado, con el fin de profundizar en las aportaciones que puedo ofrecer a los proyectos de la compañía.
+
+Atentamente,
+Bolívar Hakim
+Valencia, Venezuela

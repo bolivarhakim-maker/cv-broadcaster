@@ -1,0 +1,15 @@
+Estimado equipo de selección de {nombre_empresa},
+
+Es un gusto saludarles. Les escribo motivado por un gran interés en integrarme a su equipo de trabajo ocupando el rol de {puesto}.
+
+Como estudiante de Análisis de Sistemas, cuento con una sólida preparación en desarrollo de software, estructuración lógica y gestión de redes. Durante mi trayectoria formativa y profesional, he consolidado competencias técnicas dirigidas a solucionar problemas intrincados, maximizar el rendimiento tecnológico e implementar soluciones prácticas que se alinean con las demandas operativas de cualquier entidad.
+
+Me defino por tener una alta capacidad de adaptación técnica, pensamiento crítico y aptitud para acoplarme con agilidad a equipos de trabajo diversos. Mi experiencia abarca el soporte técnico, la conservación de sistemas, la administración de redes y el diseño de proyectos orientados a la automatización de procesos, brindándome una mirada integral que conecta el software, el hardware y la conectividad.
+
+Junto a este mensaje encontrarán mi currículum en PDF para que puedan analizar a detalle mis antecedentes académicos, conocimientos técnicos y proyectos realizados.
+
+Les agradezco el tiempo dedicado a evaluar mi postulación. Quedo plenamente disponible para coordinar una entrevista técnica o presencial cuando lo estimen pertinente, con el propósito de detallar de qué manera mis competencias se integran con las metas de la empresa.
+
+Atentamente,
+Bolívar Hakim
+Valencia, Venezuela
