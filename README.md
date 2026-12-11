@@ -1,15 +1,15 @@
-# 🚀 CV Broadcaster
+# CV Broadcaster
 
 Sistema automatizado en Python para la postulación laboral persistente y cíclica. Envía correos personalizados con rotación de plantillas y adjunta tu currículum en PDF, gestionando el estado de los envíos a través de una base de datos SQLite.
 
-## 🛠️ Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 El sistema está desacoplado en tres capas principales:
 - **Capa de Datos (`database.py`):** Gestiona la persistencia y el estado de las empresas (`Pendiente` / `Enviado`) mediante SQLite.
 - **Capa de Transmisión (`sender.py`):** Maneja la conexión SMTP segura con Gmail, el adjunto del CV y la selección aleatoria de plantillas para evitar filtros antispam.
 - **Capa de Orquestación (`main.py`):** Controla el flujo de ejecución, las pausas de seguridad y los ciclos de prospección.
 
-## 📂 Estructura de Directorios
+## Estructura de Directorios
 
 ```text
 cv_broadcaster/
